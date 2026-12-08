@@ -21,6 +21,7 @@ public class IntersectionCount{
         System.out.println(count);
     }
     public static void main(String[] args){
+        
         int arr1[] = {3,5,7};
         int arr2[] = {1,3,5,7,2,9};
 
