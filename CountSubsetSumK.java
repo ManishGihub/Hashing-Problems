@@ -1,6 +1,7 @@
 import java.util.*;
 
 public class CountSubsetSumK{
+    
     public static void main(String[] args) {
         
         int arr[] = {10,2,-2,-20,10}; //ans=3
