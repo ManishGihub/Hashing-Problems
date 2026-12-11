@@ -19,6 +19,7 @@ public class CountSubsetSumK{
             sum += arr[i];
 
             if(map.containsKey(sum - k)){
+                
                 ans += map.get(sum-k);
             }
 
