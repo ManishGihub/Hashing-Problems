@@ -8,6 +8,7 @@ public class IntersectionCount{
         int count = 0;
 
         for(int i=0;i<arr1.length;i++){
+            
             set.add(arr1[i]);
         }
 
