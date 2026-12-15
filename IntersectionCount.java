@@ -13,6 +13,7 @@ public class IntersectionCount{
         }
 
         for(int i=0;i<arr2.length;i++){
+            
             if(set.contains(arr2[i])){
                 count++;
                 set.remove(arr2[i]);
