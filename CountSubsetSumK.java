@@ -29,6 +29,7 @@ public class CountSubsetSumK{
             }else{
                 
                 map.put(sum, 1);
+                
             }
         }
 
