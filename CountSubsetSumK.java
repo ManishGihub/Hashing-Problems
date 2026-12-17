@@ -11,6 +11,7 @@ public class CountSubsetSumK{
         int k = -10;
 
         map.put(0,1);
+        
         int ans = 0;
         int sum = 0;
 
