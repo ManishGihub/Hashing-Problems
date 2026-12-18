@@ -3,6 +3,7 @@ import java.util.*;
 public class Itenirary{
 
     public static String findStart(HashMap<String, String> tick){
+        
         HashMap<String, String> revMap = new HashMap<>();
 
         for(String key:tick.keySet()){
